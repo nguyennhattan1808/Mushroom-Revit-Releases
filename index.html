@@ -3,7 +3,7 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Mushroom Tools for Revit 2024</title>
+  <title>Mushroom Tools for Autodesk Revit 2024</title>
   <meta name="description" content="Mushroom Tools cho Autodesk Revit 2024 — Bộ công cụ kiến trúc giao diện Dark Glass × Luminous Arctic Mint.">
   <meta property="og:title" content="Mushroom Tools for Autodesk Revit 2024">
   <meta property="og:description" content="Tải bộ cài đặt chính thức Mushroom Tools cho Autodesk Revit 2024 (.exe / .zip).">
@@ -16,382 +16,380 @@
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body>
-  <div class="page-shell">
-    <!-- 76px Dark Glass Header + Frosted-Ice Diagonal Beam -->
-    <header class="site-header">
-      <div class="header-beam" aria-hidden="true"></div>
-      <div class="header-inner">
-        <div class="brand-lockup">
-          <a href="#" class="brand-link" aria-label="Mushroom Architecture">
-            <svg class="mushroom-logo" viewBox="0 0 168 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mushroom Architecture">
-              <path d="M 24.9,23.5 A 18.0,17.5 0 0 1 60.9,23.5" stroke="#A8F5D4" stroke-width="4.3" stroke-linecap="round"/>
-              <path d="M 4,46 L 4,35.5 A 6.25,6.25 0 0 1 16.5,35.5 L 16.5,46 M 16.5,35.5 A 6.25,6.25 0 0 1 29,35.5 L 29,46" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M 35.4,30 L 35.4,38.5 A 7.5,7.5 0 0 0 50.4,38.5 L 50.4,30" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
-              <path d="M 65.4,31.6 C 64.2,29.5 61.5,29.1 59.3,29.8 C 56.8,30.7 56.6,33.7 59.4,35.2 L 63.6,37.4 C 66.5,39.0 66.0,43.6 63.0,45.2 C 60.5,46.4 57.8,45.6 56.8,43.6" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
-              <path d="M 72.6,15.5 L 72.6,46 M 72.6,35.5 A 5.5,5.5 0 0 1 83.6,35.5 L 83.6,46" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
-              <path d="M 90.0,30 L 90.0,46 M 90.0,35.5 A 6.2,6.2 0 0 1 97.8,30" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
-              <path d="M 116.6,33.8 C 114.8,30.3 111.2,29.2 107.6,30.2 C 103.6,31.4 102.1,35.6 103.1,40.0 C 104.2,44.4 108.2,46.4 112.2,45.2 C 114.4,44.5 115.8,42.8 116.6,41.4 C 117.4,42.8 118.8,44.5 121.0,45.2 C 125.0,46.4 129.0,44.4 130.1,40.0 C 131.1,35.6 129.6,31.4 125.6,30.2 C 122.0,29.2 118.4,30.3 116.6,33.8 Z" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
-              <path d="M 137,46 L 137,35.5 A 6.25,6.25 0 0 1 149.5,35.5 L 149.5,46 M 149.5,35.5 A 6.25,6.25 0 0 1 162,35.5 L 162,46" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
-              <line x1="4" y1="67" x2="29" y2="67" stroke="#A8F5D4" stroke-width="2.1" stroke-linecap="round"/>
-              <text x="34" y="69.5" fill="#DCECF2" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="500" letter-spacing="3.5">ARCHITECTURE</text>
-            </svg>
-          </a>
-          <span class="pipe-divider" aria-hidden="true"></span>
-          <nav class="header-nav" aria-label="Primary navigation">
-            <a href="#features" class="nav-link" data-i18n="nav.features">Tính năng</a>
-            <a href="#showcase" class="nav-link" data-i18n="nav.showcase">Giao diện</a>
-            <a href="#install" class="nav-link" data-i18n="nav.install">Cài đặt</a>
-            <a href="#notes" class="nav-link" data-i18n="nav.notes">Ghi chú</a>
-          </nav>
+  <div class="bg-canvas" aria-hidden="true">
+    <div class="bg-grid"></div>
+    <div class="bg-gradient"></div>
+  </div>
+
+  <!-- 76px Dark Glass Header -->
+  <header class="site-header">
+    <div class="header-beam" aria-hidden="true"></div>
+    <div class="container header-inner">
+      <div class="header-left">
+        <a href="#" class="brand-link" aria-label="Mushroom Architecture">
+          <svg class="mushroom-logo" viewBox="0 0 168 74" fill="none" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Mushroom Architecture">
+            <path d="M 24.9,23.5 A 18.0,17.5 0 0 1 60.9,23.5" stroke="#A8F5D4" stroke-width="4.3" stroke-linecap="round"/>
+            <path d="M 4,46 L 4,35.5 A 6.25,6.25 0 0 1 16.5,35.5 L 16.5,46 M 16.5,35.5 A 6.25,6.25 0 0 1 29,35.5 L 29,46" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 35.4,30 L 35.4,38.5 A 7.5,7.5 0 0 0 50.4,38.5 L 50.4,30" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
+            <path d="M 65.4,31.6 C 64.2,29.5 61.5,29.1 59.3,29.8 C 56.8,30.7 56.6,33.7 59.4,35.2 L 63.6,37.4 C 66.5,39.0 66.0,43.6 63.0,45.2 C 60.5,46.4 57.8,45.6 56.8,43.6" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
+            <path d="M 72.6,15.5 L 72.6,46 M 72.6,35.5 A 5.5,5.5 0 0 1 83.6,35.5 L 83.6,46" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
+            <path d="M 90.0,30 L 90.0,46 M 90.0,35.5 A 6.2,6.2 0 0 1 97.8,30" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round"/>
+            <path d="M 116.6,33.8 C 114.8,30.3 111.2,29.2 107.6,30.2 C 103.6,31.4 102.1,35.6 103.1,40.0 C 104.2,44.4 108.2,46.4 112.2,45.2 C 114.4,44.5 115.8,42.8 116.6,41.4 C 117.4,42.8 118.8,44.5 121.0,45.2 C 125.0,46.4 129.0,44.4 130.1,40.0 C 131.1,35.6 129.6,31.4 125.6,30.2 C 122.0,29.2 118.4,30.3 116.6,33.8 Z" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <path d="M 137,46 L 137,35.5 A 6.25,6.25 0 0 1 149.5,35.5 L 149.5,46 M 149.5,35.5 A 6.25,6.25 0 0 1 162,35.5 L 162,46" stroke="#FFFFFF" stroke-width="4.3" stroke-linecap="round" stroke-linejoin="round"/>
+            <line x1="4" y1="67" x2="29" y2="67" stroke="#A8F5D4" stroke-width="2.1" stroke-linecap="round"/>
+            <text x="34" y="69.5" fill="#DCECF2" font-family="Inter, Segoe UI, sans-serif" font-size="9.5" font-weight="500" letter-spacing="3.5">ARCHITECTURE</text>
+          </svg>
+        </a>
+
+        <nav class="header-nav" aria-label="Primary navigation">
+          <a href="#features" class="nav-link" data-i18n="nav.features">Tính năng</a>
+          <a href="#install" class="nav-link" data-i18n="nav.install">Cài đặt</a>
+          <a href="#notes" class="nav-link" data-i18n="nav.notes">Ghi chú</a>
+        </nav>
+      </div>
+
+      <div class="header-actions">
+        <div class="lang-switch" role="group" aria-label="Language switcher">
+          <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
+          <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
+        </div>
+        <a class="icon-link" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases" target="_blank" rel="noopener noreferrer" title="GitHub Releases" aria-label="GitHub Releases">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+
+  <main class="container main-content">
+    <!-- Hero Section (2-column matching mockup) -->
+    <section class="hero-section" aria-labelledby="hero-heading">
+      <div class="hero-left">
+        <div class="status-pill" id="release-status-pill">
+          <span class="status-dot" aria-hidden="true"></span>
+          <span id="release-status-text"><span class="mono" id="hero-ver">v1.0.2</span> • <span data-i18n="hero.status.loading">Đang kiểm tra...</span></span>
         </div>
 
-        <div class="header-actions">
-          <div class="lang-switch" role="group" aria-label="Language switcher">
-            <button type="button" class="lang-btn active" data-lang="vi" aria-pressed="true">VI</button>
-            <button type="button" class="lang-btn" data-lang="en" aria-pressed="false">EN</button>
-          </div>
-          <a class="icon-link" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases" target="_blank" rel="noopener noreferrer" title="GitHub Releases" aria-label="GitHub Releases">
-            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-              <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"/>
-            </svg>
+        <h1 id="hero-heading" class="hero-title" data-i18n="hero.heading">Mushroom Tools cho Autodesk Revit 2024</h1>
+        <p class="hero-subtitle" data-i18n="hero.subtitle">Tăng tốc quy trình BIM kiến trúc với Dark Glass Ribbon &amp; bộ công cụ WPF hiện đại.</p>
+
+        <div class="cta-row">
+          <a id="primary-download-btn" class="btn-primary" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases/download/v1.0.2/Mushroom-Revit2024-Setup-v1.0.2.exe">
+            <span id="primary-btn-text">Tải bộ cài đặt (.exe) • 1.29 MB</span>
           </a>
+          <a id="zip-download-link" class="btn-secondary-dl" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases/download/v1.0.2/Mushroom-Revit2024-Setup-v1.0.2.zip">
+            <span id="zip-btn-text">Gói nén (.zip) • 863 KB</span>
+          </a>
+        </div>
+
+        <div class="compat-strip">
+          <span>Revit 2024</span>
+          <span class="compat-sep" aria-hidden="true">|</span>
+          <span>Windows 10/11 64-bit</span>
+          <span class="compat-sep" aria-hidden="true">|</span>
+          <span id="release-date-badge">16/12/2026</span>
         </div>
       </div>
-    </header>
 
-    <main class="main-content">
-      <!-- 2-Column Hero: Download + Real Revit 2024 Screenshot -->
-      <section class="card card-hero" aria-labelledby="hero-heading">
-        <div class="hero-grid">
-          <div class="hero-left">
-            <div class="hero-meta-row">
-              <div class="status-pill" id="release-status-pill">
-                <span class="status-dot" aria-hidden="true"></span>
-                <span id="release-status-text" data-i18n="hero.status.loading">Đang kiểm tra...</span>
+      <!-- Hero Right: Vector Dark Glass Ribbon + Floating 3D Filter Widget Illustration -->
+      <div class="hero-right" aria-hidden="true">
+        <div class="hero-mockup-stage">
+          <!-- Back Revit Ribbon Window -->
+          <div class="mock-revit-win">
+            <div class="mock-revit-titlebar">
+              <div class="mock-revit-brand">
+                <span class="mock-r-badge">R</span>
+                <span class="mock-qat"></span>
               </div>
-              <span class="meta-chip mono" id="release-version-badge">v1.0.2</span>
-              <span class="meta-chip" id="release-date-badge">16/12/2026</span>
+              <div class="mock-win-controls">
+                <span>—</span><span>□</span><span>×</span>
+              </div>
             </div>
-
-            <h1 id="hero-heading" class="hero-title" data-i18n="hero.heading">Mushroom Tools cho Autodesk Revit 2024</h1>
-            <p class="hero-subtitle" data-i18n="hero.subtitle">Bộ công cụ kiến trúc giao diện Dark Glass dành riêng cho Revit 2024.</p>
-
-            <div class="cta-row">
-              <a id="primary-download-btn" class="btn-primary" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases/download/v1.0.2/Mushroom-Revit2024-Setup-v1.0.2.exe">
-                <svg class="btn-icon" width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 15v4a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2v-4"/>
-                  <polyline points="7 10 12 15 17 10"/>
-                  <line x1="12" y1="15" x2="12" y2="3"/>
-                </svg>
-                <span class="btn-text-group">
-                  <span class="btn-label" id="primary-btn-label">Mushroom-Revit2024-Setup-v1.0.2.exe</span>
-                  <span class="btn-sub" id="primary-btn-sub">Bộ cài Windows • 1.29 MB</span>
+            <div class="mock-revit-tabs">
+              <span class="mock-tab-file">File</span>
+              <span class="mock-tab">Architecture</span>
+              <span class="mock-tab active">Mushroom Tools</span>
+              <span class="mock-tab">View</span>
+            </div>
+            <div class="mock-revit-ribbon">
+              <div class="mock-rib-btn">
+                <span class="mock-rib-ico">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9FF7C7" stroke-width="1.7"><polygon points="3 4 21 4 14 13 14 20 10 18 10 13 3 4"/></svg>
                 </span>
-              </a>
-
-              <a id="zip-download-link" class="btn-secondary-dl" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases/download/v1.0.2/Mushroom-Revit2024-Setup-v1.0.2.zip">
-                <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <path d="M21 8v13H3V8"/>
-                  <path d="M1 3h22v5H1z"/>
-                  <path d="M10 12h4"/>
-                </svg>
-                <span id="zip-btn-text">.zip (<span id="zip-size">863 KB</span>)</span>
-              </a>
-            </div>
-
-            <div class="compat-chips">
-              <span class="compat-chip">Autodesk Revit 2024</span>
-              <span class="compat-chip">Windows 10 / 11 (64-bit)</span>
+                <span>Lọc 3D</span>
+              </div>
+              <div class="mock-rib-btn">
+                <span class="mock-rib-ico">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DCECF2" stroke-width="1.7"><path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/></svg>
+                </span>
+                <span>Link CAD</span>
+              </div>
+              <div class="mock-rib-btn">
+                <span class="mock-rib-ico">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#9FF7C7" stroke-width="1.7"><rect x="5" y="5" width="14" height="14" rx="2"/><rect x="9" y="9" width="6" height="6"/></svg>
+                </span>
+                <span>MCP Bridge</span>
+              </div>
+              <div class="mock-rib-btn">
+                <span class="mock-rib-ico">
+                  <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="#DCECF2" stroke-width="1.7"><circle cx="12" cy="12" r="3"/><path d="M19.4 15a1.65 1.65 0 0 0 .33 1.82l.06.06a2 2 0 1 1-2.83 2.83l-.06-.06a1.65 1.65 0 0 0-1.82-.33 1.65 1.65 0 0 0-1 1.51V21a2 2 0 0 1-4 0v-.09A1.65 1.65 0 0 0 9 19.4a1.65 1.65 0 0 0-1.82.33l-.06.06a2 2 0 1 1-2.83-2.83l.06-.06a1.65 1.65 0 0 0 .33-1.82 1.65 1.65 0 0 0-1.51-1H3a2 2 0 0 1 0-4h.09A1.65 1.65 0 0 0 4.6 9a1.65 1.65 0 0 0-.33-1.82l-.06-.06a2 2 0 1 1 2.83-2.83l.06.06A1.65 1.65 0 0 0 9 4.6a1.65 1.65 0 0 0 1-1.51V3a2 2 0 0 1 4 0v.09a1.65 1.65 0 0 0 1 1.51 1.65 1.65 0 0 0 1.82-.33l.06-.06a2 2 0 1 1 2.83 2.83l-.06.06a1.65 1.65 0 0 0-.33 1.82V9c.26.604.852.997 1.51 1H21a2 2 0 0 1 0 4h-.09c-.658.003-1.25.396-1.51 1Z"/></svg>
+                </span>
+                <span>Cài Đặt</span>
+              </div>
             </div>
           </div>
 
-          <div class="hero-right">
-            <div class="shot-frame shot-hero" id="hero-shot-frame" data-shot-container>
-              <img
-                id="hero-shot-img"
-                src="./assets/screenshots/hero-revit.png"
-                alt="Mushroom Tools inside Autodesk Revit 2024"
-                loading="eager"
-              />
-              <div class="shot-placeholder">
-                <div class="shot-ph-icon" aria-hidden="true">
-                  <svg width="28" height="28" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                    <rect x="3" y="3" width="18" height="18" rx="2"/>
-                    <circle cx="8.5" cy="8.5" r="1.5"/>
-                    <polyline points="21 15 16 10 5 21"/>
-                  </svg>
-                </div>
-                <div class="shot-ph-title" data-i18n="shot.hero.placeholderTitle">Ảnh chụp thực tế từ Revit 2024</div>
-                <div class="shot-ph-path mono">assets/screenshots/hero-revit.png</div>
+          <!-- Overlapping Floating Dark Glass 3D Filter Widget -->
+          <div class="mock-floating-widget">
+            <div class="mock-fw-header">
+              <span>Lọc View 3D &amp; Mini-Bar</span>
+              <span class="mock-fw-close">×</span>
+            </div>
+            <div class="mock-fw-body">
+              <div class="mock-fw-label">Tầng (Level)</div>
+              <div class="mock-fw-pills">
+                <span>1F</span><span class="is-on">2F</span><span>3F</span><span>4F</span>
               </div>
-              <button type="button" class="shot-zoom-badge" data-zoom-target="hero-shot-img" aria-label="Phóng to ảnh">
-                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-                  <polyline points="15 3 21 3 21 9"/>
-                  <polyline points="9 21 3 21 3 15"/>
-                  <line x1="21" y1="3" x2="14" y2="10"/>
-                  <line x1="3" y1="21" x2="10" y2="14"/>
-                </svg>
-                <span data-i18n="shot.zoom">Phóng to</span>
-              </button>
+
+              <div class="mock-fw-label">Section Box</div>
+              <div class="mock-fw-boxes">
+                <span></span><span class="is-on"></span><span></span><span></span>
+              </div>
+
+              <div class="mock-fw-label">Category</div>
+              <div class="mock-fw-checks">
+                <div class="mock-chk is-on"><i>✓</i><span>Walls</span></div>
+                <div class="mock-chk"><i></i><span>Doors</span></div>
+                <div class="mock-chk is-on"><i>✓</i><span>Floors</span></div>
+                <div class="mock-chk"><i></i><span>Roofs</span></div>
+              </div>
+            </div>
+            <div class="mock-fw-footer">
+              <span class="mock-fw-tag">Sync</span>
+              <span class="mock-switch"><span class="mock-switch-knob"></span></span>
             </div>
           </div>
         </div>
-      </section>
+      </div>
+    </section>
 
-      <!-- 4 Core Features (2x2 Minimal Grid) -->
-      <section id="features" class="section-block" aria-labelledby="features-heading">
-        <div class="section-head">
-          <h2 id="features-heading" class="section-title" data-i18n="features.heading">Tính năng chính</h2>
-        </div>
+    <!-- Features Section (2x2 Grid matching mockup) -->
+    <section id="features" class="section-block" aria-labelledby="features-heading">
+      <h2 id="features-heading" class="section-title-center" data-i18n="features.heading">Tính năng nổi bật trong phiên bản hiện tại</h2>
 
-        <div class="features-grid">
-          <article class="card feature-card">
-            <div class="feature-top">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M2 12s3-7 10-7 10 7 10 7-3 7-10 7-10-7-10-7Z"/>
-                  <circle cx="12" cy="12" r="3"/>
-                </svg>
-              </div>
-              <span class="feature-tag">CAD Tool</span>
-            </div>
-            <h3 class="feature-title" data-i18n="features.cad.title">Quản lý Hiển thị Link CAD</h3>
-            <p class="feature-desc" data-i18n="features.cad.desc">Bật/tắt nhanh Link theo View và áp dụng preset hiển thị đồng bộ.</p>
-          </article>
-
-          <article class="card feature-card">
-            <div class="feature-top">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
-                  <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
-                  <line x1="12" y1="22.08" x2="12" y2="12"/>
-                </svg>
-              </div>
-              <span class="feature-tag">WPF UI</span>
-            </div>
-            <h3 class="feature-title" data-i18n="features.q3d.title">Lọc View 3D &amp; Mini-Bar</h3>
-            <p class="feature-desc" data-i18n="features.q3d.desc">Lọc nhanh View 3D theo tầng, phạm vi cắt và danh mục đối tượng.</p>
-          </article>
-
-          <article class="card feature-card">
-            <div class="feature-top">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="4" y="4" width="16" height="16" rx="2"/>
-                  <rect x="9" y="9" width="6" height="6"/>
-                  <path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/>
-                </svg>
-              </div>
-              <span class="feature-tag">AI / API</span>
-            </div>
-            <h3 class="feature-title" data-i18n="features.mcp.title">Revit MCP Bridge</h3>
-            <p class="feature-desc" data-i18n="features.mcp.desc">Kết nối AI Client cục bộ an toàn để đọc và thao tác mô hình Revit.</p>
-          </article>
-
-          <article class="card feature-card">
-            <div class="feature-top">
-              <div class="feature-icon" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/>
-                  <path d="M21 3v5h-5"/>
-                </svg>
-              </div>
-              <span class="feature-tag">System</span>
-            </div>
-            <h3 class="feature-title" data-i18n="features.sys.title">Đồng bộ Giao diện &amp; Cập nhật</h3>
-            <p class="feature-desc" data-i18n="features.sys.desc">Đồng bộ giao diện Sáng/Tối, song ngữ Việt–Anh và cập nhật tự động.</p>
-          </article>
-        </div>
-      </section>
-
-      <!-- Interactive Revit 2024 Screenshot Showcase -->
-      <section id="showcase" class="card" aria-labelledby="showcase-heading">
-        <div class="showcase-head">
-          <div class="card-header showcase-title-group">
-            <svg class="card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="3" width="20" height="14" rx="2"/>
-              <line x1="8" y1="21" x2="16" y2="21"/>
-              <line x1="12" y1="17" x2="12" y2="21"/>
-            </svg>
-            <h2 id="showcase-heading" class="card-title" data-i18n="showcase.heading">Giao diện thực tế trên Revit 2024</h2>
-          </div>
-
-          <div class="showcase-tabs" role="tablist" aria-label="Screenshot tabs">
-            <button type="button" class="tab-btn active" role="tab" aria-selected="true" data-tab="ribbon" data-i18n="showcase.tab.ribbon">Ribbon</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="quick3d" data-i18n="showcase.tab.quick3d">Lọc View 3D</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="cadlink" data-i18n="showcase.tab.cadlink">Link CAD</button>
-            <button type="button" class="tab-btn" role="tab" aria-selected="false" data-tab="mcp" data-i18n="showcase.tab.mcp">Revit MCP</button>
-          </div>
-        </div>
-
-        <div class="shot-frame shot-showcase" id="showcase-shot-frame" data-shot-container>
-          <img
-            id="showcase-shot-img"
-            src="./assets/screenshots/tab-ribbon.png"
-            alt="Revit 2024 Mushroom Tools Ribbon"
-            loading="lazy"
-          />
-          <div class="shot-placeholder">
-            <div class="shot-ph-icon" aria-hidden="true">
-              <svg width="30" height="30" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round">
-                <rect x="3" y="3" width="18" height="18" rx="2"/>
-                <circle cx="8.5" cy="8.5" r="1.5"/>
-                <polyline points="21 15 16 10 5 21"/>
+      <div class="features-grid">
+        <article class="card feature-card">
+          <div class="feature-top">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/>
+                <path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>
               </svg>
             </div>
-            <div class="shot-ph-title" id="showcase-ph-title">Khung chờ ảnh chụp thực tế</div>
-            <div class="shot-ph-path mono" id="showcase-ph-path">assets/screenshots/tab-ribbon.png</div>
+            <span class="feature-tag">CAD Tool</span>
           </div>
-          <button type="button" class="shot-zoom-badge" data-zoom-target="showcase-shot-img" aria-label="Phóng to ảnh">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <polyline points="15 3 21 3 21 9"/>
-              <polyline points="9 21 3 21 3 15"/>
-              <line x1="21" y1="3" x2="14" y2="10"/>
-              <line x1="3" y1="21" x2="10" y2="14"/>
-            </svg>
-            <span data-i18n="shot.zoom">Phóng to</span>
-          </button>
+          <h3 class="feature-title" data-i18n="features.cad.title">Quản lý Hiển thị Link CAD</h3>
+          <p class="feature-desc" data-i18n="features.cad.desc">Bật/tắt nhanh Link theo từng View và áp dụng preset hiển thị đồng bộ.</p>
+        </article>
+
+        <article class="card feature-card">
+          <div class="feature-top">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73l7 4a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16z"/>
+                <polyline points="3.27 6.96 12 12.01 20.73 6.96"/>
+                <line x1="12" y1="22.08" x2="12" y2="12"/>
+              </svg>
+            </div>
+            <span class="feature-tag">WPF UI</span>
+          </div>
+          <h3 class="feature-title" data-i18n="features.q3d.title">Lọc View 3D &amp; Mini-Bar</h3>
+          <p class="feature-desc" data-i18n="features.q3d.desc">Lọc nhanh View 3D theo tầng, phạm vi cắt và danh mục đối tượng.</p>
+        </article>
+
+        <article class="card feature-card">
+          <div class="feature-top">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <rect x="4" y="4" width="16" height="16" rx="2"/>
+                <rect x="9" y="9" width="6" height="6"/>
+                <path d="M15 2v2M9 2v2M15 20v2M9 20v2M2 9h2M2 15h2M20 9h2M20 15h2"/>
+              </svg>
+            </div>
+            <span class="feature-tag">AI / API</span>
+          </div>
+          <h3 class="feature-title" data-i18n="features.mcp.title">Revit MCP Bridge (AI)</h3>
+          <p class="feature-desc" data-i18n="features.mcp.desc">Cầu nối HTTP bảo mật Bearer Token cho phép AI đọc và thao tác mô hình.</p>
+        </article>
+
+        <article class="card feature-card">
+          <div class="feature-top">
+            <div class="feature-icon" aria-hidden="true">
+              <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+                <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/>
+                <path d="M21 3v5h-5"/>
+              </svg>
+            </div>
+            <span class="feature-tag">System</span>
+          </div>
+          <h3 class="feature-title" data-i18n="features.sys.title">Đồng bộ Giao diện &amp; Tự cập nhật</h3>
+          <p class="feature-desc" data-i18n="features.sys.desc">Đồng bộ Ribbon Sáng/Tối, song ngữ Việt–Anh và kiểm tra cập nhật trong Cài Đặt.</p>
+        </article>
+      </div>
+    </section>
+
+    <!-- Ribbon & Window Preview Strip (Vector HTML/CSS/SVG matching mockup) -->
+    <section class="card preview-strip-card" aria-labelledby="preview-heading">
+      <h2 id="preview-heading" class="card-title preview-strip-title" data-i18n="preview.heading">Giao diện đồng bộ Dark Glass</h2>
+
+      <div class="preview-strip-stage" aria-hidden="true">
+        <div class="strip-revit-bar">
+          <div class="strip-revit-top">
+            <span class="strip-r-icon">R</span>
+            <span class="strip-revit-cap">Autodesk Revit 2024 — Mushroom Tools</span>
+          </div>
+          <div class="strip-revit-tabs">
+            <span class="strip-file-btn">File</span>
+            <span>Architecture</span>
+            <span>Structure</span>
+            <span>Insert</span>
+            <span>View</span>
+            <span class="is-active">Mushroom Tools</span>
+          </div>
+          <div class="strip-ribbon-panels">
+            <div class="strip-panel">
+              <div class="strip-panel-btns">
+                <span class="strip-btn-lg"><i></i><small>Link</small></span>
+                <span class="strip-btn-stack"><em>Áp preset</em><em>Tùy chỉnh</em></span>
+              </div>
+              <div class="strip-panel-label">Hiển Thị</div>
+            </div>
+            <div class="strip-panel">
+              <div class="strip-panel-btns">
+                <span class="strip-btn-lg is-mint"><i></i><small>Lọc 3D</small></span>
+                <span class="strip-btn-stack"><em>Bộ lọc 3D</em><em>Mini-Bar</em></span>
+              </div>
+              <div class="strip-panel-label">3D &amp; Lọc</div>
+            </div>
+            <div class="strip-panel">
+              <div class="strip-panel-btns">
+                <span class="strip-btn-lg is-mint"><i></i><small>MCP</small></span>
+                <span class="strip-btn-lg"><i></i><small>Bridge</small></span>
+              </div>
+              <div class="strip-panel-label">Revit MCP</div>
+            </div>
+            <div class="strip-panel">
+              <div class="strip-panel-btns">
+                <span class="strip-btn-lg"><i></i><small>Cài Đặt</small></span>
+              </div>
+              <div class="strip-panel-label">Hệ Thống</div>
+            </div>
+          </div>
         </div>
+
+        <div class="strip-mushroom-window">
+          <div class="strip-mw-head">
+            <span class="strip-mw-dot"></span>
+            <span class="strip-mw-title" id="strip-mw-version">MushroomWindow v1.0.2</span>
+            <span class="strip-mw-x">×</span>
+          </div>
+          <div class="strip-mw-body">
+            <div class="strip-mw-row">
+              <span class="strip-bar w-65"></span>
+              <span class="mock-switch"><span class="mock-switch-knob"></span></span>
+            </div>
+            <div class="strip-mw-slider">
+              <span class="strip-slider-track"><i style="width:72%"></i></span>
+            </div>
+            <div class="strip-mw-slider">
+              <span class="strip-slider-track"><i style="width:45%"></i></span>
+            </div>
+            <div class="strip-mw-row">
+              <span class="strip-bar w-45"></span>
+              <span class="mock-switch"><span class="mock-switch-knob"></span></span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Bottom 2-column Info Grid: Install + Requirements -->
+    <div id="install" class="info-grid">
+      <section class="card" aria-labelledby="install-heading">
+        <h2 id="install-heading" class="card-title card-title-mb" data-i18n="install.title">Hướng dẫn cài đặt 3 bước</h2>
+
+        <ol class="steps-list">
+          <li class="step-item">
+            <span class="step-num">01</span>
+            <div class="step-body">
+              <h3 class="step-title" data-i18n="install.step1.title">Đóng Revit 2024</h3>
+              <p class="step-desc" data-i18n="install.step1.desc">Đảm bảo đã thoát toàn bộ cửa sổ Revit trước khi cài.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">02</span>
+            <div class="step-body">
+              <h3 class="step-title" data-i18n="install.step2.title">Vượt SmartScreen: More info → Run anyway</h3>
+              <p class="step-desc" data-i18n="install.step2.desc">Nhấn <kbd>More info</kbd> rồi chọn <kbd>Run anyway</kbd> để tiếp tục.</p>
+            </div>
+          </li>
+          <li class="step-item">
+            <span class="step-num">03</span>
+            <div class="step-body">
+              <h3 class="step-title" data-i18n="install.step3.title">Chọn Always Load trong Revit</h3>
+              <p class="step-desc" data-i18n="install.step3.desc">Mở lại Revit 2024 và xác nhận <kbd>Always Load</kbd>.</p>
+            </div>
+          </li>
+        </ol>
       </section>
 
-      <!-- Two-column Info Grid: Install Guide + System Requirements -->
-      <div id="install" class="info-grid">
-        <section class="card" aria-labelledby="install-heading">
-          <div class="card-header">
-            <svg class="card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/>
-              <path d="m9 12 2 2 4-4"/>
-            </svg>
-            <h2 id="install-heading" class="card-title" data-i18n="install.title">Hướng dẫn cài đặt (3 bước)</h2>
-          </div>
+      <section class="card" aria-labelledby="req-heading">
+        <h2 id="req-heading" class="card-title card-title-mb" data-i18n="req.title">Yêu cầu hệ thống</h2>
 
-          <ol class="steps-list">
-            <li class="step-item">
-              <span class="step-num">01</span>
-              <div class="step-body">
-                <h3 class="step-title" data-i18n="install.step1.title">Đóng hoàn toàn Revit</h3>
-                <p class="step-desc" data-i18n="install.step1.desc">Thoát hết Autodesk Revit 2024 trước khi chạy bộ cài.</p>
-              </div>
-            </li>
-            <li class="step-item">
-              <span class="step-num">02</span>
-              <div class="step-body">
-                <h3 class="step-title" data-i18n="install.step2.title">Vượt Windows SmartScreen</h3>
-                <p class="step-desc" data-i18n="install.step2.desc">Nếu có cảnh báo, bấm <kbd>More info</kbd> → <kbd>Run anyway</kbd>.</p>
-              </div>
-            </li>
-            <li class="step-item">
-              <span class="step-num">03</span>
-              <div class="step-body">
-                <h3 class="step-title" data-i18n="install.step3.title">Chọn Always Load trong Revit</h3>
-                <p class="step-desc" data-i18n="install.step3.desc">Mở lại Revit 2024 và bấm <kbd>Always Load</kbd> khi được hỏi.</p>
-              </div>
-            </li>
-          </ol>
-        </section>
+        <ul class="req-check-list">
+          <li class="req-check-item">
+            <span class="req-check-badge" aria-hidden="true">✓</span>
+            <span>Autodesk Revit 2024</span>
+          </li>
+          <li class="req-check-item">
+            <span class="req-check-badge" aria-hidden="true">✓</span>
+            <span>Windows 10 / 11 (64-bit)</span>
+          </li>
+          <li class="req-check-item">
+            <span class="req-check-badge" aria-hidden="true">✓</span>
+            <span data-i18n="req.autoUpdate">Tự động cập nhật &amp; Đồng bộ hóa</span>
+          </li>
+        </ul>
+      </section>
+    </div>
 
-        <section class="card" aria-labelledby="req-heading">
-          <div class="card-header">
-            <svg class="card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <rect x="2" y="3" width="20" height="14" rx="2"/>
-              <line x1="8" y1="21" x2="16" y2="21"/>
-              <line x1="12" y1="17" x2="12" y2="21"/>
-            </svg>
-            <h2 id="req-heading" class="card-title" data-i18n="req.title">Yêu cầu hệ thống</h2>
-          </div>
-
-          <div class="req-list">
-            <div class="req-item">
-              <div class="req-icon-box" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <polygon points="12 2 2 7 12 12 22 7 12 2"/>
-                  <polyline points="2 17 12 22 22 17"/>
-                  <polyline points="2 12 12 17 22 12"/>
-                </svg>
-              </div>
-              <div>
-                <div class="req-label" data-i18n="req.revit.label">Phần mềm BIM</div>
-                <div class="req-value">Autodesk Revit 2024</div>
-              </div>
-            </div>
-
-            <div class="req-item">
-              <div class="req-icon-box" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <rect x="3" y="3" width="8" height="8" rx="1"/>
-                  <rect x="13" y="3" width="8" height="8" rx="1"/>
-                  <rect x="3" y="13" width="8" height="8" rx="1"/>
-                  <rect x="13" y="13" width="8" height="8" rx="1"/>
-                </svg>
-              </div>
-              <div>
-                <div class="req-label" data-i18n="req.os.label">Hệ điều hành</div>
-                <div class="req-value">Windows 10 / 11 (64-bit)</div>
-              </div>
-            </div>
-
-            <div class="req-item">
-              <div class="req-icon-box" aria-hidden="true">
-                <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
-                  <path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/>
-                  <path d="M21 3v5h-5"/>
-                </svg>
-              </div>
-              <div>
-                <div class="req-label" data-i18n="req.update.label">Cập nhật</div>
-                <div class="req-value" data-i18n="req.update.value">Tích hợp kiểm tra bản mới trong Cài Đặt</div>
-              </div>
-            </div>
-          </div>
-        </section>
+    <!-- Release Notes Card -->
+    <section id="notes" class="card" aria-labelledby="notes-heading">
+      <div class="notes-header">
+        <h2 id="notes-heading" class="card-title" id="notes-heading-text"><span data-i18n="notes.title">Ghi chú phát hành</span> <span class="mono" id="notes-tag-inline">v1.0.2</span></h2>
+        <a id="release-page-link" class="text-link" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="notes.viewOnGithub">Xem trên GitHub →</a>
       </div>
 
-      <!-- Release Notes Card -->
-      <section id="notes" class="card" aria-labelledby="notes-heading">
-        <div class="card-header card-header-split">
-          <div class="card-header-left">
-            <svg class="card-icon" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-              <path d="M14 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V8z"/>
-              <polyline points="14 2 14 8 20 8"/>
-              <line x1="16" y1="13" x2="8" y2="13"/>
-              <line x1="16" y1="17" x2="8" y2="17"/>
-            </svg>
-            <h2 id="notes-heading" class="card-title" data-i18n="notes.title">Ghi chú phát hành</h2>
-          </div>
-          <a id="release-page-link" class="text-link" href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases/latest" target="_blank" rel="noopener noreferrer" data-i18n="notes.viewOnGithub">Xem trên GitHub →</a>
-        </div>
+      <div id="release-notes-body" class="release-notes-body">
+        <ul>
+          <li>Phát hành Mushroom Revit 2024 phiên bản 1.0.2 (Stable).</li>
+        </ul>
+      </div>
+    </section>
+  </main>
 
-        <div class="release-notes-meta">
-          <span id="notes-release-name" class="notes-name">Mushroom Revit 2024 v1.0.2</span>
-          <span class="dot-sep" aria-hidden="true">•</span>
-          <span id="notes-release-date" class="notes-date">16/12/2026</span>
-        </div>
-
-        <div id="release-notes-body" class="release-notes-body">
-          <ul>
-            <li>Phát hành Mushroom Revit 2024 phiên bản 1.0.2 (Stable).</li>
-          </ul>
-        </div>
-      </section>
-    </main>
-
-    <!-- Mandatory Footer -->
-    <footer class="site-footer">
+  <!-- Mandatory Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
       <div class="footer-left">
-        <a href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases" target="_blank" rel="noopener noreferrer" data-i18n="footer.allReleases">Tất cả phiên bản</a>
+        <a href="https://github.com/nguyennhattan1808/Mushroom-Revit-Releases/releases" target="_blank" rel="noopener noreferrer" data-i18n="footer.allReleases">GitHub Releases</a>
         <span class="footer-sep" aria-hidden="true">•</span>
         <a href="./v1-minimal/" data-i18n="footer.minimalVersion">Bản tải tối giản (v1)</a>
       </div>
       <div class="footer-copyright">© 2026_Nguyen Nhat Tan</div>
-    </footer>
-  </div>
-
-  <!-- Lightbox Modal for Real Screenshots -->
-  <div id="lightbox-modal" class="lightbox-modal" hidden role="dialog" aria-modal="true" aria-label="Image preview">
-    <button type="button" id="lightbox-close" class="lightbox-close" aria-label="Close preview">×</button>
-    <img id="lightbox-img" src="" alt="" />
-  </div>
+    </div>
+  </footer>
 
   <script src="./app.js"></script>
 </body>
