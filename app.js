@@ -59,8 +59,7 @@
       "notes.title": "Ghi chú phát hành",
       "notes.viewOnGithub": "Xem trên GitHub →",
       "notes.empty": "Chưa có ghi chú phát hành chi tiết cho phiên bản này.",
-      "footer.allReleases": "GitHub Releases",
-      "footer.minimalVersion": "Bản tải tối giản (v1)"
+      "footer.allReleases": "GitHub Releases"
     },
     en: {
       "nav.features": "Features",
@@ -95,8 +94,7 @@
       "notes.title": "Release Notes",
       "notes.viewOnGithub": "View on GitHub →",
       "notes.empty": "No detailed release notes provided for this version.",
-      "footer.allReleases": "GitHub Releases",
-      "footer.minimalVersion": "Minimal Download Page (v1)"
+      "footer.allReleases": "GitHub Releases"
     }
   };
 
