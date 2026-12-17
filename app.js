@@ -59,7 +59,8 @@
       "notes.title": "Ghi chú phát hành",
       "notes.viewOnGithub": "Xem trên GitHub →",
       "notes.empty": "Chưa có ghi chú phát hành chi tiết cho phiên bản này.",
-      "footer.allReleases": "GitHub Releases"
+      "footer.allReleases": "GitHub Releases",
+      "footer.copyright": "© 2026 — Được phát triển bởi Nguyễn Nhật Tân"
     },
     en: {
       "nav.features": "Features",
@@ -94,7 +95,8 @@
       "notes.title": "Release Notes",
       "notes.viewOnGithub": "View on GitHub →",
       "notes.empty": "No detailed release notes provided for this version.",
-      "footer.allReleases": "GitHub Releases"
+      "footer.allReleases": "GitHub Releases",
+      "footer.copyright": "© 2026 — Developed by Nguyen Nhat Tan"
     }
   };
 
